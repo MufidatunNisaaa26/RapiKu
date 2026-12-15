@@ -45,50 +45,7 @@ export async function sendWaNotification(targetPhone, message) {
   return { ok: res.ok, mode: 'fonnte', phone: cleanPhone };
 }
 
-export const BOJONEGORO_AREAS = [
-  'Kota Bojonegoro (Alun-alun / Pusat Kota)',
-  'Sekitar Kampus UNUGIRI',
-  'Kapas & Sekitarnya',
-  'Kalitidu',
-  'Dander',
-  'Sumberejo',
-  'Baureno',
-  'Lainnya (Kabupaten Bojonegoro)',
-];
-
-export const HOUSING_TYPES = [
-  { id: 'rumah', label: 'Rumah Tinggal' },
-  { id: 'kontrakan', label: 'Kontrakan' },
-  { id: 'kantor', label: 'Kantor Kecil / Ruko' },
-  { id: 'kos', label: 'Kamar Kos' },
-];
-
-export const RAPICLEAN_PACKAGES = [
-  {
-    id: 'kamar',
-    name: 'RapiClean Kamar / 1 Ruang',
-    desc: 'Sapu, pel, lap meja/lemari, rapikan tempat tidur & kaca.',
-    price: 25000,
-    unit: 'sesi',
-  },
-  {
-    id: 'rumah',
-    name: 'RapiClean Rumah / Kontrakan',
-    desc: 'Pembersihan 2–3 ruang utama, dapur ringan & teras.',
-    price: 65000,
-    unit: 'sesi',
-  },
-  {
-    id: 'deep',
-    name: 'RapiClean Deep / Kantor',
-    desc: 'Pembersihan menyeluruh ruko/kantor kecil + kamar mandi.',
-    price: 95000,
-    unit: 'sesi',
-  },
-];
-
 export const RAPIWASH_PRICE_PER_KG = 6000;
-export const RAPIMOVE_PRICE = 90000;
 
 export const SERVICE_CATEGORIES = [
   {
@@ -185,39 +142,6 @@ export const SERVICE_CATEGORIES = [
 ];
 
 export const TIME_SLOTS = ['Pagi (09:00 WIB)', 'Siang (13:00 WIB)', 'Sore (16:00 WIB)'];
-
-export const PAYMENT_METHODS = [
-  { id: 'qris', label: 'QRIS / E-Wallet (Tagihan via WA)' },
-  { id: 'cash', label: 'Tunai (Cash) di Lokasi' },
-];
-
-export const PROCESS_STEPS = [
-  {
-    num: '01',
-    title: 'Lihat Kategori',
-    desc: 'Pelanggan masuk web dan melihat kategori RapiClean, RapiWash, atau RapiMove.',
-  },
-  {
-    num: '02',
-    title: 'Pilih Kategori',
-    desc: 'Tentukan kategori layanan yang sesuai dengan kebutuhan hunian Anda.',
-  },
-  {
-    num: '03',
-    title: 'Pilih Jasa',
-    desc: 'Pilih jasa spesifik atau paket bulanan dengan tarif transparan.',
-  },
-  {
-    num: '04',
-    title: 'Kirim via WhatsApp',
-    desc: 'Kirim detail pesanan langsung melalui tombol WhatsApp di web.',
-  },
-  {
-    num: '05',
-    title: 'Diterima Mitra & Selesai',
-    desc: 'Pesanan diterima mitra di WhatsApp, dikerjakan, dan tagihan beres.',
-  },
-];
 
 export function formatRupiah(amount) {
   return new Intl.NumberFormat('id-ID', {
